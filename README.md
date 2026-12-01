@@ -11,11 +11,11 @@
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     &nbsp;
-    <a href="https://leetcode.com/u/harsh__511/">
+    <a href="https://leetcode.com/u/harsh__511">
       <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
     </a>
     &nbsp;
-    <a href="mailto:YOUR_EMAIL@gmail.com">
+    <a href="mailto:khasgiwale.harsh@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     &nbsp;
@@ -134,7 +134,7 @@
         <code>Next.js App Router</code> + <code>Clerk Auth</code> (synced via <code>Svix</code> webhooks to MongoDB). Slot reservations execute inside atomic <code>Prisma $transaction</code> blocks. Media streams route peer-to-peer via <code>PeerJS</code> with isolated local/remote stream hooks.
       </details>
       <br/>
-      <a href="https://github.com/harsh-1214"><b>📂 Source Code ↗</b></a>
+      <a href="https://github.com/harsh-1214/Medimeet"><b>📂 Source Code ↗</b></a>
     </td>
   </tr>
   <tr>
@@ -146,7 +146,7 @@
       <p>
         Extracts expiration dates and metadata from uploaded IDs/documents using <b>Gemini Vision AI</b>, compresses images client-side via <b>HTML5 Canvas JPEG encoding</b> before upload, and schedules automated renewal alerts directly into <b>Google Calendar</b> via OAuth.
       </p>
-      <a href="https://github.com/harsh-1214"><b>📂 Source Code ↗</b></a>
+      <a href="https://github.com/harsh-1214/document-expiry-tracker"><b>📂 Source Code ↗</b></a>
     </td>
   </tr>
 </table>
@@ -157,6 +157,6 @@
 
 <div align="center">
   <a href="https://leetcode.com/u/harsh__511/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats" />
+    <img src="https://leetcode.com/u/harsh__511?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats" />
   </a>
 </div>
