@@ -157,6 +157,6 @@
 
 <div align="center">
   <a href="https://leetcode.com/u/harsh__511/">
-    <img src="https://leetcode.com/u/harsh__511?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/harsh__511?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats" />
   </a>
 </div>
