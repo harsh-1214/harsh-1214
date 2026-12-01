@@ -115,7 +115,10 @@
         <code>Monaco Editor</code> ➔ <code>Socket.IO Rooms</code> (live broadcast) &amp; <code>diff-match-patch</code> (saves initial snapshot + compact deltas in MongoDB). Code runs are queued via <code>BullMQ + Redis</code> to isolated worker processes calling <code>OnlineCompiler API</code>.
       </details>
       <br/>
-      <a href="https://github.com/harsh-1214/CodexUnity"><b>📂 Source Code ↗</b></a>
+      <p>
+        <a href="https://codex-unity-client-five.vercel.app"><b>🌐 Live Demo ↗</b></a> &nbsp;|&nbsp;
+        <a href="https://github.com/harsh-1214/CodexUnity"><b>📂 Source Code ↗</b></a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>🩺 MediMeet</h3>
@@ -124,7 +127,7 @@
         <code>Next.js 14</code> <code>TypeScript</code> <code>Prisma</code> <code>MongoDB</code> <code>PeerJS</code> <code>Clerk</code>
       </p>
       <ul>
-        <li>Peer-to-peer 1-on-1 WebRTC video calls via PeerJS.</li>
+        <li>Peer-to-peer 1-on-1 WebRTC video calls via PeerJS + <code>sendBeacon</code> cleanup.</li>
         <li>Zero double-bookings using atomic Prisma <code>$transaction</code> locks.</li>
         <li>Automated user syncing via Clerk &amp; Svix webhooks.</li>
       </ul>
@@ -134,7 +137,10 @@
         <code>Next.js App Router</code> + <code>Clerk Auth</code> (synced via <code>Svix</code> webhooks to MongoDB). Slot reservations execute inside atomic <code>Prisma $transaction</code> blocks. Media streams route peer-to-peer via <code>PeerJS</code> with isolated local/remote stream hooks.
       </details>
       <br/>
-      <a href="https://github.com/harsh-1214/Medimeet"><b>📂 Source Code ↗</b></a>
+      <p>
+        <a href="https://medimeet-eta.vercel.app"><b>🌐 Live Demo ↗</b></a> &nbsp;|&nbsp;
+        <a href="https://github.com/harsh-1214"><b>📂 Source Code ↗</b></a>
+      </p>
     </td>
   </tr>
   <tr>
@@ -146,17 +152,21 @@
       <p>
         Extracts expiration dates and metadata from uploaded IDs/documents using <b>Gemini Vision AI</b>, compresses images client-side via <b>HTML5 Canvas JPEG encoding</b> before upload, and schedules automated renewal alerts directly into <b>Google Calendar</b> via OAuth.
       </p>
-      <a href="https://github.com/harsh-1214/document-expiry-tracker"><b>📂 Source Code ↗</b></a>
+      <p>
+        <a href="https://document-expiry-tracker-iota.vercel.app"><b>🌐 Live Demo ↗</b></a> &nbsp;|&nbsp;
+        <a href="https://github.com/harsh-1214/document-expiry-tracker"><b>📂 Source Code ↗</b></a>
+      </p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🧩 Algorithmic Problem Solving
+### 🧩 Algorithmic Problem Solving (C++)
 
 <div align="center">
+  <!-- Shows ONLY Solved Count & Difficulty Breakdown (Hides Rank & Contest Rating) -->
   <a href="https://leetcode.com/u/harsh__511/">
-    <img src="https://leetcard.jacoblin.cool/harsh__511?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/harsh__511?theme=dark&font=JetBrains%20Mono&hide=ranking&border=0&radius=12" alt="LeetCode Solved Problems" />
   </a>
 </div>
