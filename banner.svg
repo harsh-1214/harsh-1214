@@ -1,0 +1,57 @@
+<svg width="850" height="210" viewBox="0 0 850 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="850" height="210" rx="14" fill="url(#bgGrad)" />
+  <rect width="850" height="210" rx="14" fill="url(#grid)" />
+  <rect x="0.5" y="0.5" width="849" height="209" rx="13.5" stroke="#1E293B" />
+
+  
+  <rect x="40" y="0" width="770" height="2.5" fill="url(#accentLine)" />
+
+  
+  <circle cx="28" cy="24" r="5" fill="#EF4444" fill-opacity="0.85" />
+  <circle cx="46" cy="24" r="5" fill="#F59E0B" fill-opacity="0.85" />
+  <circle cx="64" cy="24" r="5" fill="#10B981" fill-opacity="0.85" />
+  <text x="86" y="28" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">~/harsh-1214 — zsh</text>
+
+  
+  <text x="42" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">Harsh Khasgiwale</text>
+  <text x="42" y="120" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600">&gt; Full-Stack Software Engineer // Real-Time Systems &amp; C++ DSA</text>
+
+  
+  <g transform="translate(42, 146)">
+    <rect x="0" y="0" width="96" height="28" rx="6" fill="#1E293B" stroke="#334155" />
+    <text x="48" y="18" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Next.js 14</text>
+
+    <rect x="108" y="0" width="82" height="28" rx="6" fill="#1E293B" stroke="#334155" />
+    <text x="149" y="18" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Node.js</text>
+
+    <rect x="202" y="0" width="94" height="28" rx="6" fill="#1E293B" stroke="#334155" />
+    <text x="249" y="18" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Socket.IO</text>
+
+    <rect x="308" y="0" width="76" height="28" rx="6" fill="#1E293B" stroke="#334155" />
+    <text x="346" y="18" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">WebRTC</text>
+
+    <rect x="396" y="0" width="120" height="28" rx="6" fill="#1E293B" stroke="#334155" />
+    <text x="456" y="18" text-anchor="middle" fill="#818CF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">BullMQ + Redis</text>
+
+    <rect x="528" y="0" width="82" height="28" rx="6" fill="#1E293B" stroke="#334155" />
+    <text x="569" y="18" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">C++ DSA</text>
+  </g>
+</svg>
